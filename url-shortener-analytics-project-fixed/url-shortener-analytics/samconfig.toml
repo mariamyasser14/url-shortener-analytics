@@ -1,0 +1,14 @@
+version = 0.1
+
+[default.deploy.parameters]
+stack_name = "set472-url-shortener"
+resolve_s3 = true
+s3_prefix = "set472-url-shortener"
+region = "eu-north-1"
+confirm_changeset = true
+capabilities = "CAPABILITY_IAM"
+parameter_overrides = "ProjectName=\"set472-url-shortener\" RateLimitPerMinute=\"30\""
+image_repositories = []
+
+[default.global.parameters]
+region = "eu-north-1"

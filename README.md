@@ -1,1 +1,1 @@
-# url-shortener-analytics
+sudo ./sam-installation/install# url-shortener-analytics

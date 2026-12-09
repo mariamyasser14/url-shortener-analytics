@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>LinkMetrics — URL Shortener & Analytics</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><div class="brand">↗ LinkMetrics</div><div id="userArea"></div></header>
+  <main class="container">
+    <section id="authPanel" class="panel auth">
+      <h1>Welcome to LinkMetrics</h1><p>Shorten links. Understand your audience.</p>
+      <div class="tabs"><button id="loginTab" class="active">Sign in</button><button id="signupTab">Create account</button></div>
+      <form id="authForm">
+        <label>Email<input id="email" type="email" required autocomplete="email"></label>
+        <label>Password<input id="password" type="password" minlength="8" required autocomplete="current-password"></label>
+        <button class="primary" id="authSubmit">Sign in</button>
+      </form><p id="authMessage" class="message"></p>
+    </section>
+    <section id="appPanel" hidden>
+      <div class="hero"><div><h1>Your links, measured.</h1><p>Manage short links and understand click performance.</p></div></div>
+      <section class="stats">
+        <article class="stat"><span>Total links</span><strong id="totalUrls">0</strong></article>
+        <article class="stat"><span>Total clicks</span><strong id="totalClicks">0</strong></article>
+        <article class="stat"><span>Top link clicks</span><strong id="topClicks">0</strong></article>
+      </section>
+      <section class="panel">
+        <h2>Create a short link</h2>
+        <form id="shortenForm" class="shorten"><input id="longUrl" type="url" placeholder="https://your-long-url.com/page" required><button class="primary">Shorten URL</button></form>
+        <p id="shortenMessage" class="message"></p>
+      </section>
+      <section class="panel"><div class="sectionhead"><h2>Your links</h2><button id="refreshButton" class="secondary">Refresh</button></div>
+        <div class="tablewrap"><table><thead><tr><th>Original URL</th><th>Short link</th><th>Clicks</th><th>Created</th><th>Actions</th></tr></thead><tbody id="linksBody"></tbody></table></div>
+      </section>
+      <section class="panel"><h2>Click activity</h2><p class="muted">Click counts per link. Select Analytics to inspect recent click records and country summary.</p><div id="analyticsDetail" class="analytics">Choose Analytics on one of your links.</div></section>
+    </section>
+  </main>
+  <footer>SET 472 Cloud Computing Project · Serverless URL Shortener with Analytics</footer>
+  <script src="config.js"></script><script src="app.js"></script>
+</body></html>
